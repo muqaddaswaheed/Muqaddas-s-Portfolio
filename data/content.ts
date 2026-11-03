@@ -122,7 +122,7 @@ export const experience: Job[] = [
   {
     kind: "work",
     company: "Deventia Tech",
-    role: "Senior MERN Stack Developer",
+    role: "MERN Stack Developer",
     duration: "Apr 2026 — Present",
     location: "Full-time",
     points: [
@@ -291,7 +291,7 @@ export const posts = [
 ];
 
 export const highlights = [
-  "Senior MERN Stack Developer at Deventia Tech, building full-stack applications end to end.",
+  "MERN Stack Developer at Deventia Tech, building full-stack applications end to end.",
   "Promoted from Frontend Intern to Frontend Developer at HHTechHub.",
   "Shipped 6+ applications to production across e-commerce, delivery, booking, and NGO platforms.",
   "BS Computer Science, PMAS Arid Agriculture University — CGPA 3.9/4.0.",

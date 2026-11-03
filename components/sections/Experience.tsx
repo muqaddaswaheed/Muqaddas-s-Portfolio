@@ -25,7 +25,7 @@ export default function Experience() {
           as="h1"
           eyebrow="Career"
           title="Experience & Education"
-          subtitle="From Frontend Intern to Senior MERN Stack Developer — every role, degree, and certification on my CV."
+          subtitle="From Frontend Intern to MERN Stack Developer — every role, degree, and certification on my CV."
         />
 
         <div className="relative mx-auto max-w-4xl">

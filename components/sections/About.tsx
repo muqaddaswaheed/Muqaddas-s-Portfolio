@@ -104,7 +104,7 @@ export default function About() {
                   management with Redux Toolkit.
                 </p>
                 <p className="mt-4 leading-relaxed text-ink-muted">
-                  Currently a Senior MERN Stack Developer at{" "}
+                  Currently a MERN Stack Developer at{" "}
                   <span className="font-medium text-ink">Deventia Tech</span>. Before that I built
                   backend services and REST APIs as a Node.js Developer at{" "}
                   <span className="font-medium text-ink">BXTrack Solutions</span>, and started at{" "}
