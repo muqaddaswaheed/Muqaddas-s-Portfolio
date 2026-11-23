@@ -12,7 +12,9 @@ import {
   CheckCircle2,
   FileDown,
   ArrowUpRight,
+  MessageSquare,
 } from "lucide-react";
+import Availability from "@/components/ui/Availability";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { site } from "@/data/site";
 import { cn, linkTarget } from "@/lib/utils";
@@ -44,23 +46,18 @@ export default function Contact() {
           as="h1"
           eyebrow="Contact"
           title="Let's build something great"
-          subtitle="Have a project in mind or just want to say hi? I'm currently available for new work."
+          subtitle="Hiring for a role, planning a project, or just want to say hi? I'd be glad to hear from you."
         />
 
         <div className="card overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr]">
             {/* Info side */}
             <div className="border-b border-line bg-paper-alt p-6 sm:p-8 md:p-10 lg:border-b-0 lg:border-r">
-              <div className="eyebrow">
-                <span className="relative flex h-2 w-2">
-                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-50" />
-                  <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
-                </span>
-                Available for freelance & full-time
-              </div>
+              <Availability stacked />
               <h2 className="mt-6 text-2xl font-bold tracking-tight text-ink">Get in touch</h2>
               <p className="mt-2 leading-relaxed text-ink-muted">
-                I usually respond within a day. Let&apos;s talk about your product.
+                I usually reply within a day — whether it&apos;s a role on your team or a project
+                you&apos;re planning.
               </p>
 
               <div className="mt-8 space-y-2.5">
@@ -100,13 +97,19 @@ export default function Contact() {
                 })}
               </div>
 
-              <a
-                href={site.resume}
-                download={site.resumeFileName}
-                className="btn btn-secondary mt-6 w-full"
-              >
-                <FileDown className="h-4 w-4 text-ink-muted" /> Download my CV
-              </a>
+              {/* One path for hiring teams, one for project work */}
+              <div className="mt-6 grid gap-3 sm:grid-cols-2">
+                <a href={site.resume} download={site.resumeFileName} className="btn btn-secondary">
+                  <FileDown className="h-4 w-4 text-ink-muted" /> Download CV
+                </a>
+                <a
+                  href={site.projectHref}
+                  {...linkTarget(site.projectHref)}
+                  className="btn btn-secondary"
+                >
+                  <MessageSquare className="h-4 w-4 text-ink-muted" /> Discuss a Project
+                </a>
+              </div>
             </div>
 
             {/* Form side */}
@@ -181,7 +184,7 @@ export default function Contact() {
                       rows={5}
                       value={form.message}
                       onChange={(e) => setForm({ ...form, message: e.target.value })}
-                      placeholder="Tell me about your project…"
+                      placeholder="Tell me about the role or project…"
                       className="input resize-none"
                     />
                   </div>

@@ -4,7 +4,7 @@ import Contact from "@/components/sections/Contact";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with Muqaddas Waheed — available for freelance and full-time full-stack development work.",
+    "Get in touch with Muqaddas Waheed, Full-Stack MERN Developer in Rawalpindi — open to on-site, hybrid and remote roles, plus freelance and contract projects.",
 };
 
 export default function ContactPage() {

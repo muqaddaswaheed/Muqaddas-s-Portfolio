@@ -9,13 +9,13 @@ import {
   Mail,
   FileDown,
   ArrowRight,
-  CalendarDays,
   MapPin,
   Sparkles,
 } from "lucide-react";
 import Aurora from "@/components/ui/Aurora";
 import MagneticButton from "@/components/ui/MagneticButton";
 import Counter from "@/components/ui/Counter";
+import StatusDot from "@/components/ui/StatusDot";
 import { site } from "@/data/site";
 import { experience } from "@/data/content";
 import { linkTarget } from "@/lib/utils";
@@ -28,18 +28,9 @@ const socials = [
   { icon: Mail, href: site.socials.email, label: "Email" },
 ];
 
-// A real scheduler when site.booking is set, a pre-filled call request otherwise —
-// so the button always does what its label promises.
-const bookingFallback = `mailto:${site.email}?subject=${encodeURIComponent(
-  "Booking a call"
-)}&body=${encodeURIComponent(
-  "Hi Muqaddas,\n\nI'd like to book a call about a project.\n\nWhat I'm building:\nTimeline:\nTimes that work for me:\n"
-)}`;
-const bookingHref = site.booking || bookingFallback;
-
 // Headline lines; the second one carries the teal accent.
 const headline = [
-  { words: ["Full", "Stack"], className: "text-ink" },
+  { words: ["Full-Stack"], className: "text-ink" },
   { words: ["MERN", "Developer"], className: "text-accent" },
 ];
 
@@ -63,11 +54,8 @@ export default function Hero() {
         {/* Left */}
         <div>
           <motion.div {...rise(0)} className="eyebrow">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-50" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
-            </span>
-            Available for new projects
+            <StatusDot />
+            {site.availability.roles}
           </motion.div>
 
           <motion.p
@@ -110,15 +98,12 @@ export default function Hero() {
           </motion.p>
 
           <motion.div {...rise(6)} className="mt-9 flex flex-wrap items-center gap-3">
-            <MagneticButton href="/contact" variant="primary">
-              Hire Me{" "}
-              <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
+            <MagneticButton href={site.resume} download={site.resumeFileName} variant="primary">
+              <FileDown className="h-4 w-4" /> Download CV
             </MagneticButton>
-            <MagneticButton href={bookingHref} variant="outline">
-              <CalendarDays className="h-4 w-4 text-ink-muted" /> Book a Call
-            </MagneticButton>
-            <MagneticButton href={site.resume} download={site.resumeFileName} variant="outline">
-              <FileDown className="h-4 w-4 text-ink-muted" /> Download CV
+            <MagneticButton href="/contact" variant="outline">
+              Contact Me{" "}
+              <ArrowRight className="h-4 w-4 text-ink-muted transition-transform duration-200 group-hover:translate-x-0.5" />
             </MagneticButton>
           </motion.div>
 

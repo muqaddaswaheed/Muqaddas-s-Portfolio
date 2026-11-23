@@ -178,7 +178,9 @@ export default function Navbar() {
             aria-label="Download CV"
             className="btn btn-secondary btn-sm hidden h-9 sm:inline-flex"
           >
-            <FileDown className="h-3.5 w-3.5" /> CV
+            {/* Full label where there's room; "CV" keeps the bar from crowding at md */}
+            <FileDown className="h-3.5 w-3.5" />
+            <span className="hidden lg:inline">Download</span> CV
           </a>
           <Link href="/contact" className="btn btn-primary btn-sm group hidden h-9 sm:inline-flex">
             Let&apos;s talk

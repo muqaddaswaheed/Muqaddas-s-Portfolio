@@ -1,9 +1,20 @@
 // Source of truth: public/MuqaddasWaheed.pdf (the CV). Keep this file in sync with it.
+
+const email = "muqaddaswaheed0@gmail.com";
+// Paste a Cal.com / Calendly link here to make "Discuss a Project" open a real
+// scheduler. Until then it opens a pre-filled project email.
+const booking = "";
+
+/** A mailto: link that opens the visitor's email app with the subject (and body) filled in. */
+const mailto = (subject: string, body?: string) =>
+  `mailto:${email}?subject=${encodeURIComponent(subject)}` +
+  (body ? `&body=${encodeURIComponent(body)}` : "");
+
 export const site = {
   name: "Muqaddas Waheed",
-  role: "Senior MERN Stack Developer",
+  role: "Full-Stack MERN Developer",
   location: "Rawalpindi, Pakistan",
-  email: "muqaddaswaheed0@gmail.com",
+  email,
   phone: "03222450019",
   phoneHref: "tel:+923222450019",
   url: "https://muqaddaswaheed.dev",
@@ -11,21 +22,31 @@ export const site = {
   pitch:
     "Building scalable web applications, REST APIs, Admin Panels and Payment Integrations.",
   tagline:
-    "Senior MERN Stack Developer building scalable, secure web applications with React.js, Next.js, Node.js, Express.js and MongoDB.",
+    "Full-Stack MERN Developer building scalable, secure web applications with React.js, Next.js, Node.js, Express.js and MongoDB.",
   available: true,
+  // Written for recruiters and clients alike. `roles` is the short form (hero,
+  // footer); add `projects` wherever there's room for the full line.
+  availability: {
+    roles: "Open to On-site, Hybrid & Remote Opportunities",
+    projects: "Freelance & Contract Projects",
+  },
   resume: "/MuqaddasWaheed.pdf",
   // Filename the browser saves the CV as.
-  resumeFileName: "Muqaddas_Waheed_CV.pdf",
-  // Paste a Cal.com / Calendly link here to make "Book a Call" open a real
-  // scheduler. Until then it falls back to the contact page.
-  booking: "",
+  resumeFileName: "Muqaddas-Waheed-CV.pdf",
+  // Where every "Discuss a Project" button goes.
+  projectHref:
+    booking ||
+    mailto(
+      "Project discussion",
+      "Hi Muqaddas,\n\nI'd like to discuss a project with you.\n\nWhat we're building:\nTimeline:\nHow you could help:\n"
+    ),
   socials: {
     github: "https://github.com/muqaddaswaheed",
     linkedin: "https://www.linkedin.com/in/muqaddas-waheed",
-    email: "mailto:muqaddaswaheed0@gmail.com",
+    email: mailto("Hello from your portfolio"),
   },
   roles: [
-    "Senior MERN Stack Developer",
+    "Full-Stack MERN Developer",
     "Next.js Architect",
     "React & TypeScript Engineer",
     "Backend & API Specialist",

@@ -1,10 +1,20 @@
 "use client";
 
 import Image from "next/image";
-import { Quote, CheckCircle2, Github, Linkedin, Mail, MapPin, FileDown } from "lucide-react";
+import {
+  Quote,
+  CheckCircle2,
+  Github,
+  Linkedin,
+  Mail,
+  MapPin,
+  FileDown,
+  MessageSquare,
+} from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Reveal from "@/components/ui/Reveal";
 import Counter from "@/components/ui/Counter";
+import StatusDot from "@/components/ui/StatusDot";
 import { highlights, heroStats } from "@/data/content";
 import { site } from "@/data/site";
 import { linkTarget } from "@/lib/utils";
@@ -56,13 +66,11 @@ export default function About() {
                 <span className="inline-flex items-center gap-1.5">
                   <MapPin className="h-4 w-4 text-ink-subtle" /> {site.location}
                 </span>
-                <span className="inline-flex items-center gap-2">
-                  <span className="relative flex h-2 w-2">
-                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-50" />
-                    <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
-                  </span>
-                  Available for work
+                <span className="inline-flex items-center gap-2 text-ink">
+                  <StatusDot />
+                  {site.availability.roles}
                 </span>
+                <span>{site.availability.projects}</span>
               </div>
 
               <div className="mt-6 flex justify-center gap-2">
@@ -86,6 +94,13 @@ export default function About() {
               >
                 <FileDown className="h-4 w-4" /> Download CV
               </a>
+              <a
+                href={site.projectHref}
+                {...linkTarget(site.projectHref)}
+                className="btn btn-secondary mt-2.5 w-full"
+              >
+                <MessageSquare className="h-4 w-4 text-ink-muted" /> Discuss a Project
+              </a>
             </div>
           </Reveal>
 
@@ -94,8 +109,8 @@ export default function About() {
             <Reveal>
               <div className="card p-6 sm:p-8">
                 <p className="text-[1.0625rem] leading-relaxed text-ink-muted sm:text-lg">
-                  I&apos;m <span className="font-semibold text-ink">Muqaddas Waheed</span>, a MERN
-                  Stack Developer from Rawalpindi, Pakistan. I build scalable, secure, and responsive
+                  I&apos;m <span className="font-semibold text-ink">Muqaddas Waheed</span>, a
+                  Full-Stack MERN Developer from Rawalpindi, Pakistan. I build scalable, secure, and responsive
                   web applications with{" "}
                   <span className="font-medium text-ink">
                     React.js, Next.js, Node.js, Express.js and MongoDB

@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import Logo from "@/components/ui/Logo";
 import NavMenuLink from "@/components/ui/NavMenuLink";
+import StatusDot from "@/components/ui/StatusDot";
 import { nav, type NavItem } from "@/data/nav";
 import { site } from "@/data/site";
 import { cn, linkTarget } from "@/lib/utils";
@@ -106,11 +107,8 @@ export default function Footer() {
             {site.available && (
               <div className="mt-6 flex min-h-11 items-center lg:mt-auto">
                 <p className="inline-flex items-center gap-2 rounded-full border border-line bg-paper px-3 py-1 text-[13px] font-medium text-ink-muted">
-                  <span className="relative flex h-2 w-2">
-                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-50" />
-                    <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
-                  </span>
-                  Available for new projects
+                  <StatusDot />
+                  {site.availability.roles}
                 </p>
               </div>
             )}

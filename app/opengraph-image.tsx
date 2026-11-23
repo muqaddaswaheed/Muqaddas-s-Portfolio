@@ -48,7 +48,7 @@ export default function OG() {
           >
             M
           </div>
-          Available for work
+          {site.availability.roles}
         </div>
         <div style={{ fontSize: 92, fontWeight: 800, marginTop: 40, letterSpacing: -2 }}>
           {site.name}

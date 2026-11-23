@@ -32,8 +32,10 @@ export const metadata: Metadata = {
   description: site.tagline,
   keywords: [
     "Muqaddas Waheed",
-    "Senior MERN Stack Developer",
+    "Full-Stack MERN Developer",
     "MERN Stack Developer",
+    "Remote MERN Developer",
+    "Full Stack Developer Rawalpindi",
     "Next.js Developer",
     "Full Stack Developer",
     "React Developer",
