@@ -233,7 +233,7 @@ export const projects: Project[] = [
       "Driver matching runs off live availability rather than a scheduled assignment step.",
       "Store operators track the fulfillment pipeline on a surface separate from the shopping flow.",
     ],
-    live: "https://sidequest-roan-one.vercel.app/storeAdmin",
+    live: "https://side-quest.deventiatech.com",
     repoNote: "Private — client codebase",
     gradient: "from-emerald-500/20 via-teal-500/10 to-transparent",
   },
