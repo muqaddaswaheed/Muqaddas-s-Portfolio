@@ -17,7 +17,7 @@ export const site = {
   email,
   phone: "03222450019",
   phoneHref: "tel:+923222450019",
-  url: "https://muqaddaswaheed.dev",
+  url: "https://muqaddas-s-portfolio.vercel.app",
   // The one line the homepage leads with — keep it concrete, not aspirational.
   pitch:
     "Building scalable web applications, REST APIs, Admin Panels and Payment Integrations.",
