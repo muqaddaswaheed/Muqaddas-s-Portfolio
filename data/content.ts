@@ -21,6 +21,7 @@ import {
   Gauge,
   Puzzle,
   CreditCard,
+  Sparkles,
   type LucideIcon,
 } from "lucide-react";
 
@@ -102,6 +103,16 @@ export const skillGroups: SkillGroup[] = [
       { name: "Git", level: 92, tag: "Expert" },
       { name: "GitHub", level: 92, tag: "Expert" },
       { name: "Postman", level: 88, tag: "Advanced" },
+    ],
+  },
+  {
+    title: "AI-Assisted Development",
+    icon: Sparkles,
+    skills: [
+      { name: "Claude Code", level: 88, tag: "Advanced" },
+      { name: "Cursor", level: 88, tag: "Advanced" },
+      { name: "ChatGPT", level: 90, tag: "Advanced" },
+      { name: "Google Antigravity", level: 78, tag: "Proficient" },
     ],
   },
 ];
