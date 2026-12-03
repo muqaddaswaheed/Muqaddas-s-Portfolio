@@ -15,7 +15,7 @@ export const site = {
   role: "Full-Stack MERN Developer",
   location: "Rawalpindi, Pakistan",
   email,
-  phone: "03222450019",
+  phone: "+92 322 2450019",
   phoneHref: "tel:+923222450019",
   url: "https://muqaddas-s-portfolio.vercel.app",
   // The one line the homepage leads with — keep it concrete, not aspirational.
